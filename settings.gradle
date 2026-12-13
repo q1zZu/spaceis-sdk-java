@@ -1,5 +1,5 @@
 rootProject.name = 'spaceis-sdk-java'
 
 // Client
-include 'client'
+include 'spaceis-sdk-client'
 
